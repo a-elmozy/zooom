@@ -1,0 +1,9 @@
+# Local helper scripts & release archives
+tools/
+*.zip
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
